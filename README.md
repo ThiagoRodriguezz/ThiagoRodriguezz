@@ -1,12 +1,11 @@
 <div align="center">
-# Olá, eu sou o Thiago! 👋
- 
+Olá, eu sou o Thiago Rodrigues! 👋
 ### Estudante de Ciências da Computação @ PUC Minas Coreu
 #### 🚀 1º Semestre 
  
 </div>
----
- 
+
+<div align="center">
 ### 👨‍💻 Sobre mim
  
 - 🎓 Estudando **Ciências da Computação** na PUC Minas
@@ -39,7 +38,8 @@
 ---
  
 <div align="center">
-### 🌐 Me encontra por aí
+
+🌐 Me encontre por aqui 🌐
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-rodrigues-431057397/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagorodrigues.private@gmail.com)
