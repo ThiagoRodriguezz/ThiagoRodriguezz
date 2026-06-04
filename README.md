@@ -40,7 +40,7 @@
  
 | Repositório | Descrição |
 |---|---|
-| [AEDS1](https://github.com/seu-usuario/AEDS1) | 📚 Atividades de Algoritmos e Estruturas de Dados I |
+| [AEDS1](https://github.com/ThiagoRodriguezz/AEDS1) | 📚 Atividades de Algoritmos e Estruturas de Dados I |
  
 ---
  
