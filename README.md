@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Thiago Rodrigues! 👋
+## Olá, eu sou o Thiago Rodrigues! 👋
 
 ### Estudante de Ciências da Computação @ PUC Minas Coreu
 #### 🚀 1º Semestre 
